@@ -105,7 +105,7 @@ const portfolioData = {
       imagen:
         "/portfolio-img.png",
       tecnologias: ["Vite", "React", "Tailwind", "EmailJS"],
-      github: "https://github.com/portfolio",
+      github: "https://github.com/nbatista04/portfolio",
       demo: "https://nbatistadev.eu",
     },
     {
@@ -118,7 +118,7 @@ const portfolioData = {
       imagen:
         "/gestor-gastos-img.png",
       tecnologias: ["Node.js", "Vite", "React", "Tailwind", "Express", "MongoDB"],
-      github: "https://github.com/gestor-gastos",
+      github: "https://github.com/nbatista04/gestor-gastos",
       demo: "https://gestor-gastos.nbatistadev.eu",
     },
      {
@@ -131,7 +131,7 @@ const portfolioData = {
       imagen:
         "/mealweek-img.png",
       tecnologias: ["Node.js", "Vite", "React", "Tailwind", "Express", "MongoDB"],
-      github: "https://github.com/mealweek",
+      github: "https://github.com/nbatista04/mealweek",
       demo: "https://mealweek.nbatistadev.eu",
     },
   ],
